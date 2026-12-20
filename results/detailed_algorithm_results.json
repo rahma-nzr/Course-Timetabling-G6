@@ -1,0 +1,356 @@
+{
+    "basic_bt_results": {
+        "method": "Basic BT",
+        "feasible": true,
+        "objective": 1,
+        "nodes": 26235243,
+        "attempts": 84382938,
+        "failures": 58147696,
+        "backtracks": 26235242,
+        "time": 258.53817800000024,
+        "solution": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 3,
+            "C5": 5,
+            "C6": 4,
+            "C7": 5,
+            "C8": 1,
+            "C9": 1,
+            "C10": 3,
+            "C11": 5,
+            "C12": 6,
+            "C13": 4,
+            "C14": 2
+        }
+    },
+    "fc_results": {
+        "method": "Forward Checking",
+        "feasible": true,
+        "objective": 1,
+        "nodes": 6179,
+        "attempts": 8394,
+        "failures": 2216,
+        "backtracks": 8394,
+        "bound_prunes": 2630,
+        "time": 0.282339908999802,
+        "solution": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 3,
+            "C5": 5,
+            "C6": 4,
+            "C7": 5,
+            "C8": 1,
+            "C9": 1,
+            "C10": 3,
+            "C11": 5,
+            "C12": 6,
+            "C13": 4,
+            "C14": 2
+        }
+    },
+    "ac3_results": {
+        "method": "AC-3",
+        "arc_consistency": true,
+        "revisions": 1,
+        "domain_wipeout": false,
+        "time": 0.0006023270002515346,
+        "domains_after": {
+            "C1": [
+                1,
+                2,
+                4,
+                5,
+                6
+            ],
+            "C2": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C3": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C4": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C5": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C6": [
+                4,
+                5,
+                6
+            ],
+            "C7": [
+                1,
+                4,
+                5
+            ],
+            "C8": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C9": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C10": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C11": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C12": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "C13": [
+                2,
+                3,
+                4
+            ],
+            "C14": [
+                2,
+                6
+            ]
+        }
+    },
+    "cp_sat_results": {
+        "method": "CP-SAT",
+        "feasible": true,
+        "objective": 1.0,
+        "status": "OPTIMAL",
+        "time": 0.019193369000277016,
+        "branches": 142,
+        "conflicts": 0,
+        "solution": {
+            "C1": 6,
+            "C2": 2,
+            "C3": 6,
+            "C4": 3,
+            "C5": 5,
+            "C6": 5,
+            "C7": 5,
+            "C8": 1,
+            "C9": 1,
+            "C10": 4,
+            "C11": 5,
+            "C12": 4,
+            "C13": 2,
+            "C14": 2
+        }
+    },
+    "milp_results": {
+        "method": "MILP + HiGHS",
+        "feasible": true,
+        "objective": 1,
+        "status": "Optimal",
+        "time": 0.01633739471435547,
+        "variables": 75,
+        "constraints": 167,
+        "solution": {
+            "C1": 6,
+            "C2": 2,
+            "C3": 3,
+            "C4": 4,
+            "C5": 6,
+            "C6": 5,
+            "C7": 1,
+            "C8": 5,
+            "C9": 3,
+            "C10": 5,
+            "C11": 5,
+            "C12": 6,
+            "C13": 3,
+            "C14": 2
+        }
+    },
+    "local_search_results": {
+        "method": "Simulated Annealing",
+        "feasible": true,
+        "objective": 1,
+        "hard_violations": 0,
+        "soft_violations": 1,
+        "evaluation_score": 1,
+        "time": 8.550333738327026,
+        "solution": {
+            "C1": 6,
+            "C2": 2,
+            "C3": 1,
+            "C4": 5,
+            "C5": 3,
+            "C6": 5,
+            "C7": 4,
+            "C8": 6,
+            "C9": 3,
+            "C10": 4,
+            "C11": 5,
+            "C12": 6,
+            "C13": 2,
+            "C14": 2
+        }
+    },
+    "local_experiment_results": {
+        "Small": {
+            "method": "Simulated Annealing",
+            "courses": 8,
+            "objective": 0,
+            "hard_violations": 0,
+            "feasible": true,
+            "time": 0.022136449813842773,
+            "solution": {
+                "C1": 3,
+                "C2": 2,
+                "C3": 1,
+                "C4": 3,
+                "C5": 6,
+                "C6": 5,
+                "C7": 4,
+                "C8": 5
+            }
+        },
+        "Medium": {
+            "method": "Simulated Annealing",
+            "courses": 11,
+            "objective": 0,
+            "hard_violations": 0,
+            "feasible": true,
+            "time": 0.04389619827270508,
+            "solution": {
+                "C1": 3,
+                "C2": 2,
+                "C3": 3,
+                "C4": 5,
+                "C5": 6,
+                "C6": 4,
+                "C7": 1,
+                "C8": 1,
+                "C9": 1,
+                "C10": 2,
+                "C11": 1
+            }
+        },
+        "Large": {
+            "method": "Simulated Annealing",
+            "courses": 14,
+            "objective": 1,
+            "hard_violations": 0,
+            "feasible": true,
+            "time": 1.5661118030548096,
+            "solution": {
+                "C1": 6,
+                "C2": 2,
+                "C3": 1,
+                "C4": 6,
+                "C5": 5,
+                "C6": 5,
+                "C7": 5,
+                "C8": 1,
+                "C9": 1,
+                "C10": 6,
+                "C11": 5,
+                "C12": 4,
+                "C13": 3,
+                "C14": 2
+            }
+        }
+    },
+    "fc_mrv_results": {
+        "method": "FC + MRV",
+        "feasible": true,
+        "objective": 1,
+        "nodes": 976,
+        "attempts": 975,
+        "failures": 0,
+        "backtracks": 975,
+        "bound_prunes": 570,
+        "time": 0.113363,
+        "solution": {
+            "C1": 4,
+            "C2": 2,
+            "C3": 4,
+            "C4": 5,
+            "C5": 1,
+            "C6": 4,
+            "C7": 1,
+            "C8": 3,
+            "C9": 1,
+            "C10": 3,
+            "C11": 1,
+            "C12": 3,
+            "C13": 2,
+            "C14": 2
+        }
+    },
+    "degree_lcv_results": {
+        "method": "FC + MRV + Degree + LCV",
+        "feasible": true,
+        "objective": 1,
+        "nodes": 658,
+        "attempts": 657,
+        "failures": 0,
+        "backtracks": 657,
+        "bound_prunes": 425,
+        "time": 0.181041,
+        "solution": {
+            "C1": 4,
+            "C2": 2,
+            "C3": 5,
+            "C4": 4,
+            "C5": 1,
+            "C6": 4,
+            "C7": 1,
+            "C8": 3,
+            "C9": 1,
+            "C10": 3,
+            "C11": 1,
+            "C12": 3,
+            "C13": 2,
+            "C14": 2
+        }
+    }
+}

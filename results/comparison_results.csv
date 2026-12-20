@@ -1,0 +1,12 @@
+Instance,Method,Feasible,Objective,Time (s),Effort,Optimal
+Small,Local Search,Yes,0,0.0221,"20,000 iterations",Yes
+Small,CP-SAT,Yes,0,0.0505,Constraint programming,Yes
+Medium,Local Search,Yes,0,0.0439,"20,000 iterations",Yes
+Medium,CP-SAT,Yes,0,0.0385,Constraint programming,Yes
+Large,Basic Backtracking,Yes,1,258.5382,"26,235,243 nodes",Yes
+Large,Forward Checking,Yes,1,0.2823,"6,179 nodes",Yes
+Large,FC + MRV,Yes,1,0.1134,976 nodes,Yes
+Large,FC + MRV + Degree + LCV,Yes,1,0.181,658 nodes,Yes
+Large,Local Search,Yes,1,1.5661,"20,000 iterations",Yes
+Large,CP-SAT,Yes,1,0.048,Constraint programming,Yes
+Large,MILP + HiGHS,Yes,1,0.0163,"75 variables, 167 constraints",Yes
